@@ -4,9 +4,7 @@ import 'package:http/http.dart' as http;
 class ComplaintService {
   static const String instanceUrl =
       'https://thinqloudsolutions66-dev-ed.develop.my.salesforce.com';
-
-  static const String accessToken =
-      '00DWU00000fn5CC!AQEAQKEZPBkXcSDzBCrbCzqc4kNjSJ3zUn3ZfOE0p.bI.RDZiyrc0j5CCazVBUbVHeMAE13TKfMDAUg77qOA43lK_ThC3RL.'; // dev only
+// dev only
 
   static Future<Map<String, dynamic>> createComplaint({
     required String title,
